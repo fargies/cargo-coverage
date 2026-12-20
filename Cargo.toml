@@ -22,3 +22,4 @@ regex = "1.13.2"
 
 [package.metadata.release]
 pre-release-hook = ["git", "cliff", "-o", "ChangeLog.md", "--tag", "{{version}}" ]
+publish = false
